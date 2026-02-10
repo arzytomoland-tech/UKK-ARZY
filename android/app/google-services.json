@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "280901402802",
+    "project_id": "ukkarzy",
+    "storage_bucket": "ukkarzy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280901402802:android:23d529aa659b6b6e9349ab",
+        "android_client_info": {
+          "package_name": "com.example.ukk_arzy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq44d05tdvyWolnt4afGQBTtAp46aoPJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
